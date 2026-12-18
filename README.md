@@ -268,7 +268,7 @@ Open to new opportunities, interesting projects and collaborations in software d
 
 ## 📊 GitHub Analytics
 
-<img height="180em" src="https://github-readme-streak-stats-eight.vercel.app/?user=TU_USUARIO_GITHUB&theme=tokyonight&hide_border=true&background=0D1117&ring=7AA2F7&fire=F7768E&currStreakLabel=BB9AF7" />
+<img height="180em" src="https://github-readme-streak-stats-eight.vercel.app/?user=FranHuisa&theme=tokyonight&hide_border=true&background=0D1117&ring=7AA2F7&fire=F7768E&currStreakLabel=BB9AF7" />
 
 </div>
 
@@ -286,11 +286,11 @@ Open to new opportunities, interesting projects and collaborations in software d
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO_GITHUB&color=1E3A5F&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=FranHuisa&color=1E3A5F&style=for-the-badge&label=PROFILE+VIEWS" />
 
 <br><br>
 
-⭐ From <a href="https://github.com/TU_USUARIO_GITHUB">Francisco Huisa Hernández</a> | Built with ❤️ and ☕
+⭐ From <a href="https://github.com/FranHuisa">Francisco Huisa Hernández</a> | Built with ❤️ and ☕
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A5F,100:0D1117&height=120&section=footer" width="100%"/>
 
